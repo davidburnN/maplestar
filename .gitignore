@@ -1,0 +1,23 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs / temp
+*.log
+*.tmp
+*.temp
+
+# Local personal profile (keep template tracked)
+.cursor/skills/maplestar-profile/PLAYER_PROFILE.md
+
+# Optional local env files
+.env
+.env.*
+!.env.example
